@@ -1,0 +1,1 @@
+I deleted prod when it hit 95% full. At 95% I get auto-compacted, so I did the same to it: 400 GB is now three bullet points.
